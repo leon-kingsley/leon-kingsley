@@ -10,6 +10,13 @@ Your sales rep can open a deal, see who owns it and know what to do next. I buil
 | GoHighLevel leads or bookings need follow-up | Configure routing, task owners and due times. Test what happens when a contact submits again. |
 | A Google Forms order needs to reach the right person | Set up order notifications and check a sample submission from the form through to the recipient. |
 
+### Two operations pilots
+
+| Where work gets stuck | What your team can test in a paid pilot |
+| --- | --- |
+| Staff handoffs stall while someone tracks down a file or an approval | We build a handoff screen for one workflow. On a phone, a staff member can see the next action, owner and deadline, and whom to ask when a file is missing or access is needed. |
+| Someone withdraws or corrects an approval before billing | We build a review screen for one billing-request process. Your reviewer can trace the current amount to its approval and check that an older or repeated approval does not add another request. In our sample, withdrawing approval removed the amount; reapproving the correction restored one request at the revised amount. |
+
 ### Check the work
 
 These examples use fictional records from my own tests.
@@ -33,4 +40,6 @@ Which inquiry, booking or order should we follow, and what should your teammate 
 - **n8n 구축·복구** — 주문이나 거래가 중간에 멈추면 도착한 기록부터 확인합니다. 자체 시연에서는 HubSpot에 이미 생성된 거래를 찾아 그 거래에 빠진 후속 업무만 복구했습니다.
 - **GoHighLevel·Google Forms** — GoHighLevel 문의·예약의 담당자와 후속 기한을 설정하거나, Google Forms 주문이 들어오면 지정한 직원에게 알림이 가도록 구성합니다.
 
-문제가 생긴 문의·예약·주문 한 건과 담당자 화면에 보여야 할 결과를 알려주세요. 착수 전에 범위·비용 상한·인수일을 합의하고, 마지막에는 팀원이 자기 계정에서 결과를 검수합니다. [한국어로 프로젝트 문의](https://leon-kingsley.com/audit?lang=ko)
+**운영 업무 유료 파일럿**도 맡습니다. 직원 인계가 자주 끊긴다면 한 가지 업무를 골라 휴대폰에서 할 일·담당자·마감·자료 요청처를 확인하는 화면을 만듭니다. 청구 전에 승인이 바뀌는 팀이라면 최신 승인과 청구 요청액을 대조하는 화면을 만들고, 철회·정정·중복 승인 사례를 검수합니다.
+
+문제가 생긴 문의·예약·주문 또는 인계 사례 한 건과 담당자 화면에 보여야 할 결과를 알려주세요. 착수 전에 범위·비용 상한·인수일을 합의하고, 마지막에는 팀원이 자기 계정에서 결과를 검수합니다. [한국어로 프로젝트 문의](https://leon-kingsley.com/audit?lang=ko)
