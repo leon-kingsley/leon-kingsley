@@ -1,45 +1,54 @@
-# Leon Kingsley · CRM & workflow automation
+![Leon Kingsley — CRM and workflow repair for HubSpot, Pipedrive and n8n](https://raw.githubusercontent.com/leon-kingsley/leon-kingsley/main/assets/crm-cover.png)
 
-Your sales rep can open a deal, see who owns it and know what to do next. I build and repair the workflows behind that screen.
+When a customer is waiting for a quote, anyone on your team should be able to open the deal and see who promised it and when it is due. I’m Leon. I build and repair CRM workflows so the next person can pick up where a colleague left off.
 
-| What your team needs | What I can deliver |
-| --- | --- |
-| A new inquiry needs an owner and a due date | Set up a HubSpot or Pipedrive pipeline, route incoming leads and create linked follow-up tasks. |
-| Your team is moving from monday.com to Pipedrive | Map boards and fields, move the agreed records, reconcile them against the source and walk your staff through their first day in Pipedrive. |
-| An n8n workflow stops partway through | Trace an order or HubSpot deal, identify what arrived, and repair the missing step. Check the receiving system before retrying. |
-| GoHighLevel leads or bookings need follow-up | Configure routing, task owners and due times. Test what happens when a contact submits again. |
-| A Google Forms order needs to reach the right person | Set up order notifications and check a sample submission from the form through to the recipient. |
+[Discuss a project](https://leon-kingsley.com/audit?lang=en) · [Pipedrive test record (1 page)](https://leon-kingsley.com/pipedrive-sample.pdf) · [Watch an n8n order check (19 sec)](https://leon-kingsley.com/n8n-order-check.mp4) · [한국어 안내](#한국어)
 
-### Two operations pilots
+## See the work
 
-| Where work gets stuck | What your team can test in a paid pilot |
-| --- | --- |
-| Staff handoffs stall while someone tracks down a file or an approval | We build a handoff screen for one workflow. On a phone, a staff member can see the next action, owner and deadline, and whom to ask when a file is missing or access is needed. |
-| Someone withdraws or corrects an approval before billing | We build a review screen for one billing-request process. Your reviewer can trace the current amount to its approval and check that an older or repeated approval does not add another request. In our sample, withdrawing approval removed the amount; reapproving the correction restored one request at the revised amount. |
+These are my own demonstrations with fictional records.
 
-### Check the work
+- **A form sent the same inquiry twice.** Pipedrive kept one deal and one linked follow-up, both with the original owner. You can also run a local example that distinguishes a retry from a genuinely new inquiry. [Runnable example](https://github.com/leon-kingsley/pipedrive-follow-up-demo)
+- **HubSpot had the deal, but the rep had no task.** An n8n workflow stopped after creating the deal. I restored one missing follow-up on the original deal. [Before and after (1-page PDF)](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up.pdf)
+- **An order sync stopped halfway.** I matched the $72 order to one row by sale ID, currency and amount. The $49 order had no matching row at the time of the check, so I set it aside for investigation before retrying. [How I checked the two orders](https://community.n8n.io/t/how-i-check-which-orders-arrived-before-retrying-an-n8n-workflow/330141)
 
-These examples use fictional records from my own tests.
+## What you can hire me for
 
-- **Pipedrive.** I submitted the same inquiry twice. One deal and one follow-up remained, both with the original owner. [Run the local example](https://github.com/leon-kingsley/pipedrive-follow-up-demo) · [Read the Pipedrive test record](https://leon-kingsley.com/pipedrive-sample.pdf)
-- **n8n and HubSpot.** A deal had been created when the workflow stopped. I restored the missing follow-up on that same deal.
-- **GoHighLevel.** A test contact received a follow-up due at 9 a.m. the next day. Submitting that contact again left the same task in place.
-- **n8n order handling.** One sample order matched the receiving table on sale ID, currency and amount. The second had no matching row at the time of the check. [Read the check and watch the 19-second demo](https://community.n8n.io/t/how-i-check-which-orders-arrived-before-retrying-an-n8n-workflow/330141)
+- **CRM setup and migration.** I build HubSpot and Pipedrive pipelines with clear owners and due dates. For a move from monday.com to Pipedrive, I map the agreed boards and fields, reconcile records against the source, fix discrepancies and walk staff through a familiar deal.
+- **Workflow builds and repairs.** I trace missing HubSpot tasks and interrupted n8n order flows. For Google Forms orders, I set up the notification and check that a sample reaches the right person.
+- **GoHighLevel lead and booking follow-up.** I configure who receives an inquiry and when they should act. In my own test, submitting the same contact again left the original follow-up in place, due at 9 a.m. the next day.
 
-### Discuss a project
+<details>
+<summary><strong>Paid pilots for staff handoffs and billing review</strong></summary>
 
-Which inquiry, booking or order should we follow, and what should your teammate see when it is done? An anonymized example is enough for a first conversation. Before work starts, we agree on the scope, a cost ceiling and a handoff date. I compare the result with the source, correct discrepancies, and have a member of your team repeat the check in their own account. [Project inquiry](https://leon-kingsley.com/audit?lang=en)
+**Staff handoff.** For one workflow, I build a phone-friendly view showing the next action, its owner, its deadline and whom to ask for missing files or access.
+
+**Billing review.** For one approval process, I build a view connecting the current billing request to its approval. In my sample, withdrawing approval removed the amount. Reapproving the correction brought back one request at the revised amount.
+
+</details>
+
+## Working together
+
+We agree on the scope, a cost ceiling and a handoff date before I start. I compare the result with the source, fix discrepancies, and give your team a short guide. At handoff, a team member chooses a familiar example and runs the check in their own account.
+
+I completed HubSpot Academy’s Revenue Operations certification and Pipedrive Academy’s setup course for admins.
+
+**What should your teammate see when the work is done?** One anonymized inquiry, order or handoff is enough to start. [Tell me about your project](https://leon-kingsley.com/audit?lang=en) · [Find me on Upwork](https://www.upwork.com/freelancers/leonk47)
 
 ---
 
 ## 한국어
 
-팀원이 거래를 열었을 때 담당자와 다음 할 일, 후속 연락 기한을 한눈에 볼 수 있도록 영업 시스템을 구축하고 고칩니다.
+고객에게 오늘 견적을 보내기로 했다면, 처음 통화한 직원이 자리를 비워도 동료가 거래를 열어 약속한 내용과 기한을 확인할 수 있어야 합니다. 안녕하세요, 레온입니다. 이런 인계가 자연스럽게 이어지도록 CRM을 구축하고 끊긴 자동화를 고칩니다. [한국어로 견적 문의](https://leon-kingsley.com/audit?lang=ko)
 
-- **HubSpot·Pipedrive 구축 및 이전** — 파이프라인과 문의 배정을 설정합니다. monday.com에서 Pipedrive로 이전할 때는 원본과 대조해 누락을 고치고, 직원이 새 화면에서 익숙한 거래를 직접 처리할 때까지 인계합니다.
-- **n8n 구축·복구** — 주문이나 거래가 중간에 멈추면 도착한 기록부터 확인합니다. 자체 시연에서는 HubSpot에 이미 생성된 거래를 찾아 그 거래에 빠진 후속 업무만 복구했습니다.
-- **GoHighLevel·Google Forms** — GoHighLevel 문의·예약의 담당자와 후속 기한을 설정하거나, Google Forms 주문이 들어오면 지정한 직원에게 알림이 가도록 구성합니다.
+**직접 확인하실 수 있는 자체 시연**
 
-**운영 업무 유료 파일럿**도 맡습니다. 직원 인계가 자주 끊긴다면 한 가지 업무를 골라 휴대폰에서 할 일·담당자·마감·자료 요청처를 확인하는 화면을 만듭니다. 청구 전에 승인이 바뀌는 팀이라면 최신 승인과 청구 요청액을 대조하는 화면을 만들고, 철회·정정·중복 승인 사례를 검수합니다.
+- **Pipedrive 중복 문의.** 가상 문의를 두 번 넣어도 원래 담당자에게 거래 한 건과 연결된 후속 업무 한 건이 남았습니다. [검수 기록 1쪽 · 영문](https://leon-kingsley.com/pipedrive-sample.pdf)
+- **HubSpot 후속 업무 복구.** n8n이 거래를 만든 뒤 멈춘 상황에서 원래 거래에 빠진 후속 업무 한 건을 복구했습니다. [복구 전후 1쪽 · 영문](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up.pdf)
+- **n8n 주문 대조.** 가상 주문 두 건 중 한 건은 금액과 통화가 일치하는 행을 찾았고, 한 건은 재시도 전 확인 대상으로 남겼습니다. [19초 무음 시연](https://leon-kingsley.com/n8n-order-check.mp4)
 
-문제가 생긴 문의·예약·주문 또는 인계 사례 한 건과 담당자 화면에 보여야 할 결과를 알려주세요. 착수 전에 범위·비용 상한·인수일을 합의하고, 마지막에는 팀원이 자기 계정에서 결과를 검수합니다. [한국어로 프로젝트 문의](https://leon-kingsley.com/audit?lang=ko)
+**맡기실 수 있는 일**은 HubSpot·Pipedrive 구축, monday.com에서 Pipedrive로의 이전, n8n 구축·수리, GoHighLevel 문의·예약 후속 설정, Google Forms 주문 알림입니다. 직원 인계 화면과 청구 전 승인·요청액 대조는 실제 업무 하나를 골라 유료 파일럿으로 진행할 수 있습니다.
+
+착수 전 범위·비용 상한·인수일을 합의합니다. 작업 후에는 원본과 대조해 차이를 고치고, 직원이 자기 계정에서 익숙한 사례를 직접 확인합니다. 같은 검수를 반복할 수 있도록 짧은 안내서도 드립니다. HubSpot Academy의 Revenue Operations 인증 과정과 Pipedrive Academy의 관리자 설정 과정을 마쳤습니다.
+
+**작업이 끝났을 때 담당자 화면에 무엇이 보여야 하나요?** 고객 정보를 지운 사례 한 건으로 시작할 수 있습니다. [프로젝트 문의](https://leon-kingsley.com/audit?lang=ko)
