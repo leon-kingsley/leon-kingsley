@@ -43,9 +43,9 @@ I completed HubSpot Academy’s Revenue Operations certification and Pipedrive A
 
 **직접 확인하실 수 있는 자체 시연**
 
-- **Pipedrive 중복 문의.** 가상 문의를 두 번 넣어도 원래 담당자에게 거래 한 건과 연결된 후속 업무 한 건이 남았습니다. [검수 기록 1쪽 · 영문](https://leon-kingsley.com/pipedrive-sample.pdf)
+- **Pipedrive 중복 문의.** 가상 문의를 두 번 넣어도 원래 담당자에게 거래 한 건과 연결된 후속 업무 한 건이 남았습니다. [검수 기록 1쪽 · 한국어](https://leon-kingsley.com/pipedrive-sample-ko.pdf)
 - **HubSpot 후속 업무 복구.** n8n이 거래를 만든 뒤 멈춘 상황에서 원래 거래에 빠진 후속 업무 한 건을 복구했습니다. [복구 전후 1쪽 · 영문](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up.pdf)
-- **n8n 주문 대조.** 가상 주문 두 건 중 한 건은 금액과 통화가 일치하는 행을 찾았고, 한 건은 재시도 전 확인 대상으로 남겼습니다. [19초 무음 시연](https://leon-kingsley.com/n8n-order-check.mp4)
+- **n8n 주문 대조.** 가상 주문 두 건 중 한 건은 금액과 통화가 일치하는 행을 찾았고, 한 건은 재시도 전 확인 대상으로 남겼습니다. [19초 시연 · 한국어](https://leon-kingsley.com/n8n-order-check-ko.mp4)
 
 **맡기실 수 있는 일**은 HubSpot·Pipedrive 구축, monday.com에서 Pipedrive로의 이전, n8n 구축·수리, GoHighLevel 문의·예약 후속 설정, Google Forms 주문 알림입니다. 직원 인계 화면과 청구 전 승인·요청액 대조는 실제 업무 하나를 골라 유료 파일럿으로 진행할 수 있습니다.
 
