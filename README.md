@@ -1,8 +1,8 @@
 ![Leon Kingsley — CRM and workflow repair for HubSpot, Pipedrive and n8n](https://raw.githubusercontent.com/leon-kingsley/leon-kingsley/main/assets/crm-cover.png)
 
-When a customer is waiting for a quote, anyone on your team should be able to open the deal and see who promised it and when it is due. I’m Leon. I build and repair CRM workflows so the next person can pick up where a colleague left off.
+I build and repair HubSpot and Pipedrive workflows for sales teams. When a customer is waiting for a quote, your team can open the deal, see who owns the follow-up and check when it’s due. At handoff, one of your reps walks through a deal they know and checks the result against the original inquiry.
 
-[Discuss a project](https://leon-kingsley.com/audit?lang=en) · [Pipedrive test record (1 page)](https://leon-kingsley.com/pipedrive-sample.pdf) · [Watch an n8n order check (19 sec)](https://leon-kingsley.com/n8n-order-check.mp4) · [한국어 안내](#한국어)
+[Request a project estimate](https://leon-kingsley.com/audit?lang=en) · [HubSpot recovery test (PDF)](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up.pdf) · [Pipedrive duplicate-inquiry test](https://github.com/leon-kingsley/pipedrive-follow-up-demo) · [한국어 안내](#한국어)
 
 ## See the work
 
@@ -10,7 +10,7 @@ These are my own demonstrations with fictional records.
 
 - **A form sent the same inquiry twice.** Pipedrive kept one deal and one linked follow-up, both with the original owner. You can also run a local example that distinguishes a retry from a genuinely new inquiry. [Runnable example](https://github.com/leon-kingsley/pipedrive-follow-up-demo)
 - **HubSpot had the deal, but the rep had no task.** An n8n workflow stopped after creating the deal. I restored one missing follow-up on the original deal. [Before and after (1-page PDF)](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up.pdf)
-- **An order sync stopped halfway.** I matched the $72 order to one row by sale ID, currency and amount. The $49 order had no matching row at the time of the check, so I set it aside for investigation before retrying. [How I checked the two orders](https://community.n8n.io/t/how-i-check-which-orders-arrived-before-retrying-an-n8n-workflow/330141)
+- **An order sync stopped halfway.** I matched the $72 order to one row by sale ID, currency and amount. The $49 order had no matching row at the time of the check, so I set it aside for investigation before retrying. [Watch the order check (19 sec)](https://leon-kingsley.com/n8n-order-check.mp4) · [Read the test notes](https://community.n8n.io/t/how-i-check-which-orders-arrived-before-retrying-an-n8n-workflow/330141)
 
 ## What you can hire me for
 
@@ -29,7 +29,7 @@ These are my own demonstrations with fictional records.
 
 ## Working together
 
-We agree on the scope, a cost ceiling and a handoff date before I start. I compare the result with the source, fix discrepancies, and give your team a short guide. At handoff, a team member chooses a familiar example and runs the check in their own account.
+We agree on the scope, a cost ceiling and a handoff date before I start. I compare the result with the source, fix discrepancies, and give your team a short guide. Your team keeps the field mapping or workflow notes for the part we changed.
 
 I completed HubSpot Academy’s Revenue Operations certification and Pipedrive Academy’s setup course for admins.
 
@@ -39,7 +39,7 @@ I completed HubSpot Academy’s Revenue Operations certification and Pipedrive A
 
 ## 한국어
 
-고객에게 오늘 견적을 보내기로 했다면, 처음 통화한 직원이 자리를 비워도 동료가 거래를 열어 약속한 내용과 기한을 확인할 수 있어야 합니다. 안녕하세요, 레온입니다. 이런 인계가 자연스럽게 이어지도록 CRM을 구축하고 끊긴 자동화를 고칩니다. [한국어로 견적 문의](https://leon-kingsley.com/audit?lang=ko)
+영업팀이 쓰는 HubSpot과 Pipedrive를 구축하고 끊긴 자동화를 고칩니다. 고객에게 오늘 견적을 보내기로 했다면, 첫 상담자가 자리를 비워도 동료가 거래를 열어 담당자와 발송 기한을 확인할 수 있도록 합니다. 인수할 때는 직원이 익숙한 거래를 골라 원래 문의와 직접 대조합니다. [한국어로 견적 문의](https://leon-kingsley.com/audit?lang=ko)
 
 **직접 확인하실 수 있는 자체 시연**
 
@@ -49,6 +49,6 @@ I completed HubSpot Academy’s Revenue Operations certification and Pipedrive A
 
 **맡기실 수 있는 일**은 HubSpot·Pipedrive 구축, monday.com에서 Pipedrive로의 이전, n8n 구축·수리, GoHighLevel 문의·예약 후속 설정, Google Forms 주문 알림입니다. 직원 인계 화면과 청구 전 승인·요청액 대조는 실제 업무 하나를 골라 유료 파일럿으로 진행할 수 있습니다.
 
-착수 전 범위·비용 상한·인수일을 합의합니다. 작업 후에는 원본과 대조해 차이를 고치고, 직원이 자기 계정에서 익숙한 사례를 직접 확인합니다. 같은 검수를 반복할 수 있도록 짧은 안내서도 드립니다. HubSpot Academy의 Revenue Operations 인증 과정과 Pipedrive Academy의 관리자 설정 과정을 마쳤습니다.
+착수 전 범위·비용 상한·인수일을 합의합니다. 작업 후에는 원본과 대조해 누락과 중복을 수정하고, 변경한 필드나 업무 흐름을 정리해 드립니다. 직원이 같은 검수를 반복할 수 있도록 짧은 안내서도 남깁니다. HubSpot Academy의 Revenue Operations 인증 과정과 Pipedrive Academy의 관리자 설정 과정을 마쳤습니다.
 
-**작업이 끝났을 때 담당자 화면에 무엇이 보여야 하나요?** 고객 정보를 지운 사례 한 건으로 시작할 수 있습니다. [프로젝트 문의](https://leon-kingsley.com/audit?lang=ko)
+**작업이 끝났을 때 담당자 화면에 무엇이 보여야 하나요?** 고객 정보를 지운 사례 한 건으로 시작할 수 있습니다. [프로젝트 문의](https://leon-kingsley.com/audit?lang=ko) · [Upwork에서 문의](https://www.upwork.com/freelancers/leonk47)
