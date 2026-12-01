@@ -44,7 +44,7 @@ I completed HubSpot Academy’s Revenue Operations certification and Pipedrive A
 **직원이 화면에서 확인할 수 있는 결과**
 
 - **Pipedrive 중복 문의.** 같은 문의가 두 번 접수됐을 때 원래 담당자에게 거래 한 건과 후속 업무 한 건이 남았습니다. [중복 문의 검수 결과](https://github.com/leon-kingsley/pipedrive-inquiry-follow-up#한국어)
-- **HubSpot 후속 업무 복구.** n8n이 거래를 만든 뒤 멈춘 상황에서 원래 거래에 빠진 후속 업무 한 건을 복구했습니다. [복구 전후 1쪽 · 영문](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up.pdf)
+- **HubSpot 후속 업무 복구.** n8n이 거래를 만든 뒤 멈춘 상황에서 원래 거래에 빠진 후속 업무 한 건을 복구했습니다. [복구 전후 1쪽 · 한국어](https://github.com/leon-kingsley/leon-kingsley/blob/main/evidence/hubspot-follow-up-ko.pdf)
 - **n8n 주문 대조.** 주문 두 건 중 한 건은 금액과 통화가 일치하는 행을 찾았고, 다른 한 건은 재시도 전에 확인하도록 남겼습니다. [주문 대조 영상 · 19초](https://leon-kingsley.com/n8n-order-check-ko.mp4)
 
 위 세 사례는 예시 기록으로 직접 검수했습니다.
